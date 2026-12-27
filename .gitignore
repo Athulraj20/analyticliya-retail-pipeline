@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/pipeline.py
+!/test_pipeline.py
+!/README.md
+!/orders.csv
+!/model.sql
